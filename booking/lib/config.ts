@@ -33,7 +33,7 @@ export const offerings = {
     heading: "Book a 1-on-1",
     description: "A 40-minute 1-on-1 video call on Google Meet.",
     notePrompt: "Anything you'd like me to know?",
-    prices: [{ currency: "sek", amount: 200000 }],
+    prices: [{ currency: "usd", amount: 18000 }],
     kind: "1-on-1",
   },
   exploration: {
